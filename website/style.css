@@ -1,0 +1,135 @@
+@media (max-width:800px) {
+#logo {
+    width: 350px;
+    height: auto;
+    margin: 0 auto;
+}
+
+#logo img {
+    width: 100%;
+    height: auto;
+}
+
+#opis_header {
+    font-family: arial;
+    font-size: small;
+    text-align: center;
+}
+
+#opis {
+    font-family: arial;
+    font-size: xx-small;
+    text-align: center;
+}
+
+#before_after_header {
+    font-family: Arial;
+    font-size: small;
+    text-align: center;
+    margin-top: 10%;
+}
+
+#photos {
+    width: 300px;
+    height: auto;
+    margin: 0 auto;
+}
+
+#photos img {
+    width: 100%;
+    margin-top: 5%;
+}
+
+#kontakt_header {
+    font-family: Arial;
+    font-size: small;
+    text-align: center;
+    margin-top: 10%;
+}
+
+#kontakt {
+    font-family: Arial;
+    font-size: x-small;
+    text-align: center;
+    margin-top: 5%;
+    margin-bottom: 20%;
+}
+
+#dev_info {
+    font-family: Arial;
+    font-size: small;
+    text-align: center;
+    margin-top: 30%;
+    margin-bottom: 10%;
+}
+
+}
+
+@media (min-width: 801px) {
+
+#logo {
+    width: 500px;
+    margin: 0 auto;
+}
+
+#logo img {
+    width: 100%;
+    height: auto;
+}
+
+#opis_header {
+    font-family: arial;
+    font-size: small;
+    text-align: center;
+}
+
+#opis {
+    font-family: arial;
+    font-size: xx-small;
+    text-align: center;
+}
+
+#before_after_header {
+    font-family: Arial;
+    font-size: small;
+    text-align: center;
+    margin-top: 10%;
+}
+
+#photos {
+    width: 820px;
+    height: auto;
+    margin: 0 auto;
+    display: flex;
+    gap: 0.5%;
+}
+
+#photos img {
+    width: 100%;
+    margin-top: 5%;
+}
+
+#kontakt_header {
+    font-family: Arial;
+    font-size: small;
+    text-align: center;
+    margin-top: 5%;
+}
+
+#kontakt {
+    font-family: Arial;
+    font-size: x-small;
+    text-align: center;
+    margin-top: 1%;
+    margin-bottom: 10%;
+}
+
+#dev_info {
+    font-family: Arial;
+    font-size: small;
+    text-align: center;
+    margin-top: 20%;
+    margin-bottom: 10%;
+}
+
+}
